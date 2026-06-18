@@ -1,0 +1,7 @@
+export interface Role {
+  id: string;
+  name: string;
+  description?: string;
+  permissionIds: string[];
+  isSystem: boolean;
+}
